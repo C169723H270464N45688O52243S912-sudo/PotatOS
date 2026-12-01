@@ -84,3 +84,5 @@ EXPOSE 3000 3001
 # (CUSTOM_PORT, PORT on Railway, or 3000).
 HEALTHCHECK --interval=20s --timeout=5s --start-period=60s --retries=3 \
   CMD ["/usr/local/bin/potatos-healthcheck"]
+
+RUN apk add --no-cache code-oss
